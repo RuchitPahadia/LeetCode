@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/RuchitPahadia/LeetCode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/RuchitPahadia/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/RuchitPahadia/LeetCode/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/RuchitPahadia/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/RuchitPahadia/LeetCode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/RuchitPahadia/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/RuchitPahadia/LeetCode/tree/master/0231-power-of-two) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/RuchitPahadia/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RuchitPahadia/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/RuchitPahadia/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/RuchitPahadia/LeetCode/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/RuchitPahadia/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0704-binary-search](https://github.com/RuchitPahadia/LeetCode/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/RuchitPahadia/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -507,4 +509,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/RuchitPahadia/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/RuchitPahadia/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
